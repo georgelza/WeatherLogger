@@ -1,0 +1,20 @@
+# ---- build output and IDE files -------------------------------------------------------------
+/build/
+/build-*/
+CMakeLists.txt.user*
+*.autosave
+.cache/
+.vscode/
+compile_commands.json
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+
+# Random notes, references
+misc/
+old/
+
+# ---- the logbook's own layout (data/ and rifles/ are personal so excluded) ----
+logs/
