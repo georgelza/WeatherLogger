@@ -17,4 +17,5 @@ misc/
 old/
 
 # ---- the logbook's own layout (data/ and rifles/ are personal so excluded) ----
-logs/
+#logs/
+
