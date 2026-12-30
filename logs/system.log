@@ -1,607 +1,420 @@
-[uptime_0s] [INFO] === Booting D1 Mini BME280 Logger v0.07 ===
+[uptime_0s] [INFO] === Booting D1 Mini BME280 Logger v0.17 ===
 [uptime_0s] [INFO] --- I2C Bus Scanner Start ---
-[uptime_0s] [INFO] Found I2C device at 0x68 (DS3231 RTC)
-[uptime_0s] [INFO] Found I2C device at 0x76 -> Chip ID 0x58 (BMP280 - NO humidity)
+[uptime_0s] [ERROR] No I2C devices found! Check shared D1/SCL, D2/SDA, 3V3, and GND rails.
 [uptime_0s] [INFO] --- I2C Bus Scanner End ---
-[uptime_0s] [INFO] DS3231 lost power — click 'Sync Time' in Web UI to set it.
-[uptime_1s] [INFO] Created fallback session CSV (RTC unset): /data_session_001.csv
-[uptime_1s] [ERROR] BME280/BMP280 not found! Check wiring (D1=SCL, D2=SDA).
-[uptime_2s] [INFO] AP Mode Active. SSID: D1-BME280-Logger IP: 192.168.4.1
-[uptime_2s] [ERROR] Skipping log: BME280 not initialized.
-[uptime_24s] [INFO] Wi-Fi disabled (Mode 0: Logger-Only low power).
-[uptime_25s] [INFO] AP Mode Active. SSID: D1-BME280-Logger IP: 192.168.4.1
-[uptime_25s] [INFO] Wi-Fi disabled (Mode 0: Logger-Only low power).
-[uptime_26s] [INFO] AP Mode Active. SSID: D1-BME280-Logger IP: 192.168.4.1
-[uptime_0s] [INFO] === Booting D1 Mini BME280 Logger v0.07 ===
+[uptime_0s] [ERROR] DS3231 RTC not found! Check wiring (D1=SCL, D2=SDA, 3V3, GND).
+[uptime_0s] [INFO] Created fallback CSV (BME280, RTC unset): /data_001.csv
+[uptime_1s] [ERROR] BME280 failed to initialize! Detected on bus: Unknown. Check sensor_type in /config.ini or wiring (D1=SCL, D2=SDA, 3V3, GND).
+[uptime_1s] [INFO] Wi-Fi disabled (Mode 0: Logger-Only low power).
+[uptime_1s] [ERROR] Skipping log: BME280 not initialized.
+[uptime_0s] [INFO] === Booting D1 Mini BME280 Logger v0.17 ===
 [uptime_0s] [INFO] --- I2C Bus Scanner Start ---
-[uptime_0s] [INFO] Found I2C device at 0x68 (DS3231 RTC)
-[uptime_0s] [INFO] Found I2C device at 0x76 -> Chip ID 0x58 (BMP280 - NO humidity)
+[uptime_0s] [ERROR] No I2C devices found! Check shared D1/SCL, D2/SDA, 3V3, and GND rails.
 [uptime_0s] [INFO] --- I2C Bus Scanner End ---
-[uptime_0s] [INFO] DS3231 lost power — click 'Sync Time' in Web UI to set it.
-[uptime_0s] [INFO] Created fallback session CSV (RTC unset): /data_session_002.csv
-[uptime_1s] [ERROR] BME280/BMP280 not found! Check wiring (D1=SCL, D2=SDA).
-[uptime_2s] [INFO] AP Mode Active. SSID: D1-BME280-Logger IP: 192.168.4.1
-[uptime_2s] [ERROR] Skipping log: BME280 not initialized.
-[uptime_11s] [INFO] Wi-Fi disabled (Mode 0: Logger-Only low power).
-[uptime_12s] [INFO] AP Mode Active. SSID: D1-BME280-Logger IP: 192.168.4.1
-[uptime_12s] [INFO] Wi-Fi disabled (Mode 0: Logger-Only low power).
-[uptime_60s] [INFO] AP Mode Active. SSID: D1-BME280-Logger IP: 192.168.4.1
-[uptime_62s] [ERROR] Skipping log: BME280 not initialized.
-[uptime_122s] [ERROR] Skipping log: BME280 not initialized.
-[uptime_182s] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:30:39] [INFO] Time synced from client: 2026-12-28 12:30:39
-[2026-12-28 12:30:39] [INFO] Renamed active CSV to /data_session_20261228_123039.csv
-[2026-12-28 12:31:08] [INFO] Time synced from client: 2026-12-28 12:31:08
-[2026-12-28 12:31:30] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:32:30] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:32:49] [INFO] Configuration updated via Web UI.
-[2026-12-28 12:32:49] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:32:53] [INFO] Configuration updated via Web UI.
-[2026-12-28 12:33:04] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:33:19] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:33:34] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:33:49] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:34:04] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:34:19] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:34:34] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:34:49] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:35:04] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:35:19] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:35:34] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:35:49] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:36:04] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:36:19] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:36:34] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:36:49] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:37:04] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:37:19] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:37:34] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:37:49] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:38:04] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:38:19] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:38:34] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:38:49] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:39:04] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:39:19] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:39:34] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:39:49] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:40:04] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:40:19] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:40:34] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:40:49] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:41:04] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:41:19] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:41:23] [INFO] Configuration updated via Web UI.
-[uptime_0s] [INFO] === Booting D1 Mini BME280 Logger v0.07 ===
+[uptime_0s] [ERROR] DS3231 RTC not found! Check wiring (D1=SCL, D2=SDA, 3V3, GND).
+[uptime_0s] [INFO] Created fallback CSV (BME280, RTC unset): /data_002.csv
+[uptime_1s] [ERROR] BME280 failed to initialize! Detected on bus: Unknown. Check sensor_type in /config.ini or wiring (D1=SCL, D2=SDA, 3V3, GND).
+[uptime_1s] [INFO] Wi-Fi disabled (Mode 0: Logger-Only low power).
+[uptime_1s] [ERROR] Skipping log: BME280 not initialized.
+[uptime_0s] [INFO] === Booting D1 Mini BME280 Logger v0.17 ===
 [uptime_0s] [INFO] --- I2C Bus Scanner Start ---
-[uptime_0s] [INFO] Found I2C device at 0x68 (DS3231 RTC)
-[uptime_0s] [INFO] Found I2C device at 0x76 -> Chip ID 0x58 (BMP280 - NO humidity)
+[uptime_0s] [ERROR] No I2C devices found! Check shared D1/SCL, D2/SDA, 3V3, and GND rails.
 [uptime_0s] [INFO] --- I2C Bus Scanner End ---
-[2026-12-28 12:41:25] [INFO] RTC time loaded: 2026-12-28 12:41:25
-[2026-12-28 12:41:25] [INFO] Created session CSV: /data_session_20261228_124125.csv
-[2026-12-28 12:41:25] [ERROR] BME280/BMP280 not found! Check wiring (D1=SCL, D2=SDA).
-[2026-12-28 12:41:25] [INFO] Connecting STA Wi-Fi: tinman
-[2026-12-28 12:41:30] [INFO] STA Connected. IP: 172.16.20.214
-[2026-12-28 12:41:30] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:41:46] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:42:01] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:42:16] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:42:31] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:42:46] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:43:01] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:43:16] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:43:31] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:43:46] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:44:01] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:44:16] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:44:31] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:44:46] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:45:01] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:45:16] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:45:31] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:45:46] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:46:01] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:46:16] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:46:31] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:46:46] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:47:01] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:47:16] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:47:31] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:47:46] [ERROR] Skipping log: BME280 not initialized.
-[uptime_0s] [INFO] === Booting D1 Mini BME280 Logger v0.07 ===
-[uptime_0s] [INFO] --- I2C Bus Scanner Start ---
-[uptime_0s] [INFO] Found I2C device at 0x68 (DS3231 RTC)
-[uptime_1s] [INFO] Found I2C device at 0x76 -> Chip ID 0x58 (BMP280 - NO humidity)
-[uptime_1s] [INFO] --- I2C Bus Scanner End ---
-[2026-12-28 12:48:01] [INFO] RTC time loaded: 2026-12-28 12:48:01
-[2026-12-28 12:48:01] [INFO] Created session CSV: /data_session_20261228_124801.csv
-[2026-12-28 12:48:01] [ERROR] BME280/BMP280 not found! Check wiring (D1=SCL, D2=SDA).
-[2026-12-28 12:48:01] [INFO] Connecting STA Wi-Fi: tinman
-[2026-12-28 12:48:09] [INFO] STA Connected. IP: 172.16.20.214
-[2026-12-28 12:48:09] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:48:24] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:48:39] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:48:54] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:49:09] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:49:24] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:49:39] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:49:54] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:50:09] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 12:50:24] [ERROR] Skipping log: BME280 not initialized.
-[uptime_0s] [INFO] === Booting D1 Mini BME280 Logger v0.07 ===
-[uptime_0s] [INFO] --- I2C Bus Scanner Start ---
-[uptime_0s] [INFO] Found I2C device at 0x68 (DS3231 RTC)
-[uptime_0s] [INFO] Found I2C device at 0x76 -> Chip ID 0x58 (BMP280 - NO humidity)
-[uptime_0s] [INFO] --- I2C Bus Scanner End ---
-[uptime_0s] [INFO] DS3231 lost power — click 'Sync Time' in Web UI to set it.
-[uptime_1s] [INFO] Created fallback session CSV (RTC unset): /data_session_002.csv
-[uptime_1s] [ERROR] BME280/BMP280 not found! Check wiring (D1=SCL, D2=SDA).
-[uptime_1s] [INFO] Connecting STA Wi-Fi: tinman
-[uptime_9s] [INFO] STA Connected. IP: 172.16.20.214
-[uptime_9s] [ERROR] Skipping log: BME280 not initialized.
-[uptime_0s] [INFO] === Booting D1 Mini BME280 Logger v0.08 ===
-[uptime_0s] [INFO] --- I2C Bus Scanner Start ---
-[uptime_0s] [INFO] Found I2C device at 0x68 (DS3231 RTC confirmed on bus)
-[uptime_0s] [INFO] Found I2C device at 0x76 -> Chip ID 0x58 (BMP280 - NO humidity)
-[uptime_0s] [INFO] I2C Check -> RTC (0x68): SEEN | Sensor (0x76/0x77): SEEN
-[uptime_0s] [INFO] --- I2C Bus Scanner End ---
-[uptime_0s] [INFO] DS3231 RTC initialized OK (raw RTC clock: 2000-01-01 00:00:19)
-[uptime_1s] [INFO] DS3231 lost power — click 'Sync Time' in Web UI to set it.
-[uptime_1s] [INFO] Created fallback session CSV (RTC unset): /data_session_003.csv
-[uptime_1s] [ERROR] BME280/BMP280 not found! Check wiring (D1=SCL, D2=SDA, 3V3, GND).
-[uptime_1s] [INFO] Connecting STA Wi-Fi: tinman (hostname: d1-bme280-logger)
-[uptime_6s] [INFO] STA Connected. IP: 172.16.20.214
-[uptime_7s] [ERROR] Skipping log: BME280 not initialized.
-[uptime_22s] [ERROR] Skipping log: BME280 not initialized.
-[uptime_37s] [ERROR] Skipping log: BME280 not initialized.
-[uptime_52s] [ERROR] Skipping log: BME280 not initialized.
-[uptime_0s] [INFO] === Booting D1 Mini BME280 Logger v0.08 ===
-[uptime_0s] [INFO] --- I2C Bus Scanner Start ---
-[uptime_0s] [INFO] Found I2C device at 0x68 (DS3231 RTC confirmed on bus)
-[uptime_0s] [INFO] Found I2C device at 0x76 -> Chip ID 0x58 (BMP280 - NO humidity)
-[uptime_0s] [INFO] I2C Check -> RTC (0x68): SEEN | Sensor (0x76/0x77): SEEN
-[uptime_1s] [INFO] --- I2C Bus Scanner End ---
-[uptime_1s] [INFO] DS3231 RTC initialized OK (raw RTC clock: 2000-01-01 00:00:01)
-[uptime_1s] [INFO] DS3231 lost power — click 'Sync Time' in Web UI to set it.
-[uptime_1s] [INFO] Created fallback session CSV (RTC unset): /data_session_004.csv
-[uptime_1s] [ERROR] BME280/BMP280 not found! Check wiring (D1=SCL, D2=SDA, 3V3, GND).
-[uptime_2s] [INFO] Connecting STA Wi-Fi: tinman (hostname: d1-bme280-logger)
-[uptime_9s] [INFO] STA Connected. IP: 172.16.20.214
-[uptime_9s] [ERROR] Skipping log: BME280 not initialized.
-[uptime_25s] [ERROR] Skipping log: BME280 not initialized.
-[uptime_40s] [ERROR] Skipping log: BME280 not initialized.
-[uptime_55s] [ERROR] Skipping log: BME280 not initialized.
-[uptime_57s] [INFO] Deleted CSV file: /data_session_001.csv
-[uptime_60s] [INFO] Deleted CSV file: /data_session_002.csv
-[uptime_63s] [INFO] Deleted CSV file: /data_session_003.csv
-[uptime_70s] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 13:02:01] [INFO] Time synced from client: 2026-12-28 13:02:01
-[2026-12-28 13:02:01] [INFO] Renamed active CSV to /data_session_20261228_130201.csv
-[2026-12-28 13:02:09] [INFO] Deleted CSV file: /data_session_20261228_123039.csv
-[2026-12-28 13:02:14] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 13:02:29] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 13:02:44] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 13:02:59] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 13:03:14] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 13:03:29] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 13:03:44] [ERROR] Skipping log: BME280 not initialized.
-[uptime_0s] [INFO] === Booting D1 Mini BME280 Logger v0.08 ===
-[uptime_0s] [INFO] --- I2C Bus Scanner Start ---
-[uptime_0s] [INFO] Found I2C device at 0x68 (DS3231 RTC confirmed on bus)
-[uptime_0s] [INFO] Found I2C device at 0x76 -> Chip ID 0x58 (BMP280 - NO humidity)
-[uptime_0s] [INFO] I2C Check -> RTC (0x68): SEEN | Sensor (0x76/0x77): SEEN
-[uptime_1s] [INFO] --- I2C Bus Scanner End ---
-[uptime_1s] [INFO] DS3231 RTC initialized OK (raw RTC clock: 2000-01-01 00:00:01)
-[uptime_1s] [INFO] DS3231 lost power — click 'Sync Time' in Web UI to set it.
-[uptime_1s] [INFO] Created fallback session CSV (RTC unset): /data_session_001.csv
-[uptime_1s] [ERROR] BME280/BMP280 not found! Check wiring (D1=SCL, D2=SDA, 3V3, GND).
-[uptime_2s] [INFO] Connecting STA Wi-Fi: tinman (hostname: d1-bme280-logger)
-[uptime_9s] [INFO] STA Connected. IP: 172.16.20.214
-[uptime_9s] [ERROR] Skipping log: BME280 not initialized.
-[uptime_25s] [ERROR] Skipping log: BME280 not initialized.
-[uptime_40s] [ERROR] Skipping log: BME280 not initialized.
-[uptime_55s] [ERROR] Skipping log: BME280 not initialized.
-[uptime_0s] [INFO] === Booting D1 Mini BME280 Logger v0.09 ===
-[uptime_0s] [INFO] --- I2C Bus Scanner Start ---
-[uptime_0s] [INFO] Found I2C device at 0x68 (DS3231 RTC confirmed on bus)
-[uptime_0s] [INFO] Found I2C device at 0x76 -> Chip ID 0x58 (BMP280 - NO humidity)
-[uptime_1s] [INFO] I2C Check -> RTC (0x68): SEEN | Sensor (0x76/0x77): SEEN
-[uptime_1s] [INFO] --- I2C Bus Scanner End ---
-[uptime_1s] [INFO] DS3231 RTC initialized OK (raw UTC clock: 2000-01-01 00:01:16)
-[uptime_1s] [INFO] DS3231 lost power — click 'Sync Time' in Web UI to set it.
-[uptime_1s] [INFO] Created fallback session CSV (RTC unset): /data_session_002.csv
-[uptime_2s] [ERROR] BME280/BMP280 not found! Check wiring (D1=SCL, D2=SDA, 3V3, GND).
-[uptime_2s] [INFO] Connecting STA Wi-Fi: tinman (hostname: d1-bme280-logger)
-[uptime_10s] [INFO] STA Connected. IP: 172.16.20.214
-[uptime_10s] [ERROR] Skipping log: BME280 not initialized.
-[uptime_25s] [ERROR] Skipping log: BME280 not initialized.
-[uptime_40s] [ERROR] Skipping log: BME280 not initialized.
-[uptime_55s] [ERROR] Skipping log: BME280 not initialized.
-[uptime_70s] [ERROR] Skipping log: BME280 not initialized.
-[uptime_85s] [ERROR] Skipping log: BME280 not initialized.
-[uptime_100s] [ERROR] Skipping log: BME280 not initialized.
-[uptime_115s] [ERROR] Skipping log: BME280 not initialized.
-[uptime_130s] [ERROR] Skipping log: BME280 not initialized.
-[uptime_145s] [ERROR] Skipping log: BME280 not initialized.
-[uptime_160s] [ERROR] Skipping log: BME280 not initialized.
-[uptime_175s] [ERROR] Skipping log: BME280 not initialized.
-[uptime_190s] [ERROR] Skipping log: BME280 not initialized.
-[uptime_205s] [ERROR] Skipping log: BME280 not initialized.
-[uptime_220s] [ERROR] Skipping log: BME280 not initialized.
-[uptime_235s] [ERROR] Skipping log: BME280 not initialized.
-[uptime_243s] [INFO] Deleted CSV file: /data_session_001.csv
-[2026-12-28 15:10:27] [INFO] Time synced from client (local UTC+2.0): 2026-12-28 15:10:27
-[2026-12-28 15:10:27] [INFO] Renamed active CSV to /data_session_20261228_151027.csv
-[2026-12-28 15:10:27] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:10:30] [INFO] Deleted CSV file: /data_session_20261228_130201.csv
-[2026-12-28 15:10:42] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:10:57] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:11:12] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:11:27] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:11:42] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:11:57] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:12:12] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:12:27] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:12:42] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:12:57] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:13:12] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:13:27] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:13:42] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:13:57] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:14:12] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:14:27] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:14:42] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:14:57] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:15:12] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:15:27] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:15:42] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:15:57] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:16:12] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:16:27] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:16:42] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:16:57] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:17:12] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:17:27] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:17:42] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:17:57] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:18:12] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:18:27] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:18:42] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:18:57] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:19:12] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:19:27] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:19:42] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:19:57] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:20:12] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:20:27] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:20:42] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:20:57] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:21:12] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:21:27] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:21:42] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:21:57] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:22:12] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:22:27] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:22:42] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:22:57] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:23:12] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:23:27] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:23:42] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:23:57] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:24:12] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:24:27] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:24:42] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:24:57] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:25:12] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:25:27] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:25:42] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:25:57] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:26:12] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:26:27] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:26:42] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:26:57] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:27:12] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:27:27] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:27:42] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:27:57] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:28:12] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:28:27] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:28:42] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:28:57] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:29:12] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:29:27] [ERROR] Skipping log: BME280 not initialized.
-[2026-12-28 15:29:42] [ERROR] Skipping log: BME280 not initialized.
-[uptime_0s] [INFO] === Booting D1 Mini BMP280 Logger v0.10 ===
-[uptime_0s] [INFO] --- I2C Bus Scanner Start ---
-[uptime_0s] [INFO] Found I2C device at 0x68 (DS3231 RTC confirmed on bus)
-[uptime_0s] [INFO] Found I2C device at 0x76 -> Chip ID 0x58 (BMP280 - NO humidity)
-[uptime_0s] [INFO] I2C Check -> RTC (0x68): SEEN | Sensor (0x76/0x77): SEEN
-[uptime_1s] [INFO] --- I2C Bus Scanner End ---
-[uptime_1s] [INFO] DS3231 RTC initialized OK (raw UTC clock: 2026-12-28 13:30:03)
-[2026-12-28 15:30:03] [INFO] RTC time loaded (local): 2026-12-28 15:30:03
-[2026-12-28 15:30:03] [INFO] Created session CSV (BMP280): /data_session_20261228_153003.csv
-[2026-12-28 15:30:03] [INFO] BMP280 initialized OK (detected: BMP280 (0x58))
-[2026-12-28 15:30:03] [INFO] Connecting STA Wi-Fi: tinman (hostname: d1-bme280-logger)
-[2026-12-28 15:30:11] [INFO] STA Connected. IP: 172.16.20.214
-[2026-12-28 15:30:11] [ERROR] Failed to open CSV for append: /data_session_20261228_153003.csv
-[uptime_0s] [INFO] === Booting D1 Mini BMP280 Logger v0.10 ===
-[uptime_0s] [INFO] --- I2C Bus Scanner Start ---
-[uptime_0s] [INFO] Found I2C device at 0x68 (DS3231 RTC confirmed on bus)
-[uptime_0s] [INFO] Found I2C device at 0x76 -> Chip ID 0x58 (BMP280 - NO humidity)
-[uptime_1s] [INFO] I2C Check -> RTC (0x68): SEEN | Sensor (0x76/0x77): SEEN
-[uptime_1s] [INFO] --- I2C Bus Scanner End ---
-[uptime_1s] [INFO] DS3231 RTC initialized OK (raw UTC clock: 2026-12-28 13:30:24)
-[2026-12-28 15:30:24] [INFO] RTC time loaded (local): 2026-12-28 15:30:24
-[2026-12-28 15:30:24] [INFO] Created session CSV (BMP280): /data_session_20261228_153024.csv
-[2026-12-28 15:30:24] [INFO] BMP280 initialized OK (detected: BMP280 (0x58))
-[2026-12-28 15:30:24] [INFO] Connecting STA Wi-Fi: tinman (hostname: d1-bme280-logger)
-[2026-12-28 15:30:32] [INFO] STA Connected. IP: 172.16.20.214
-[2026-12-28 15:30:32] [ERROR] Failed to open CSV for append: /data_session_20261228_153024.csv
-[2026-12-28 15:30:47] [ERROR] Failed to open CSV for append: /data_session_20261228_153024.csv
-[2026-12-28 15:31:02] [ERROR] Failed to open CSV for append: /data_session_20261228_153024.csv
-[2026-12-28 15:31:17] [ERROR] Failed to open CSV for append: /data_session_20261228_153024.csv
-[uptime_0s] [INFO] === Booting D1 Mini BMP280 Logger v0.10 ===
-[uptime_0s] [INFO] --- I2C Bus Scanner Start ---
-[uptime_0s] [INFO] Found I2C device at 0x68 (DS3231 RTC confirmed on bus)
-[uptime_1s] [INFO] Found I2C device at 0x76 -> Chip ID 0x58 (BMP280 - NO humidity)
-[uptime_1s] [INFO] I2C Check -> RTC (0x68): SEEN | Sensor (0x76/0x77): SEEN
-[uptime_1s] [INFO] --- I2C Bus Scanner End ---
-[uptime_1s] [INFO] DS3231 RTC initialized OK (raw UTC clock: 2026-12-28 13:31:31)
-[2026-12-28 15:31:31] [INFO] RTC time loaded (local): 2026-12-28 15:31:31
-[2026-12-28 15:31:31] [INFO] Created session CSV (BMP280): /data_session_20261228_153131.csv
-[2026-12-28 15:31:31] [INFO] BMP280 initialized OK (detected: BMP280 (0x58))
-[2026-12-28 15:31:31] [INFO] Connecting STA Wi-Fi: tinman (hostname: d1-bme280-logger)
-[uptime_0s] [INFO] === Booting D1 Mini BMP280 Logger v0.10 ===
-[uptime_0s] [INFO] --- I2C Bus Scanner Start ---
-[uptime_0s] [INFO] Found I2C device at 0x68 (DS3231 RTC confirmed on bus)
-[uptime_0s] [INFO] Found I2C device at 0x76 -> Chip ID 0x58 (BMP280 - NO humidity)
-[uptime_0s] [INFO] I2C Check -> RTC (0x68): SEEN | Sensor (0x76/0x77): SEEN
-[uptime_1s] [INFO] --- I2C Bus Scanner End ---
-[uptime_1s] [INFO] DS3231 RTC initialized OK (raw UTC clock: 2000-01-01 00:00:01)
-[uptime_1s] [INFO] DS3231 lost power — click 'Sync Time' in Web UI to set it.
-[uptime_1s] [INFO] Created fallback session CSV (BMP280, RTC unset): /data_session_001.csv
-[uptime_1s] [INFO] BMP280 initialized OK (detected: BMP280 (0x58))
-[uptime_1s] [INFO] Connecting STA Wi-Fi: tinman (hostname: d1-bme280-logger)
-[uptime_9s] [INFO] STA Connected. IP: 172.16.20.214
-[uptime_0s] [INFO] === Booting D1 Mini BMP280 Logger v0.10 ===
-[uptime_0s] [INFO] --- I2C Bus Scanner Start ---
-[uptime_0s] [INFO] Found I2C device at 0x68 (DS3231 RTC confirmed on bus)
-[uptime_0s] [INFO] Found I2C device at 0x76 -> Chip ID 0x58 (BMP280 - NO humidity)
-[uptime_0s] [INFO] I2C Check -> RTC (0x68): SEEN | Sensor (0x76/0x77): SEEN
-[uptime_0s] [INFO] --- I2C Bus Scanner End ---
-[uptime_0s] [INFO] DS3231 RTC initialized OK (raw UTC clock: 2000-01-01 00:00:41)
-[uptime_1s] [INFO] DS3231 lost power — click 'Sync Time' in Web UI to set it.
-[uptime_1s] [INFO] Created fallback session CSV (BMP280, RTC unset): /data_session_002.csv
-[uptime_1s] [INFO] BMP280 initialized OK (detected: BMP280 (0x58))
-[uptime_1s] [INFO] Connecting STA Wi-Fi: tinman (hostname: d1-bme280-logger)
-[uptime_12s] [INFO] STA Connected. IP: 172.16.20.214
-[2026-12-28 15:32:40] [INFO] Time synced from client (local UTC+2.0): 2026-12-28 15:32:40
-[2026-12-28 15:32:40] [INFO] Renamed active CSV to /data_session_20261228_153240.csv
-[2026-12-28 15:32:44] [INFO] Deleted CSV file: /data_session_001.csv
-[2026-12-28 15:32:44] [ERROR] Failed to open CSV for append: /data_session_20261228_153240.csv
-[2026-12-28 15:32:47] [INFO] Deleted CSV file: /data_session_20261228_151027.csv
-[2026-12-28 15:32:59] [ERROR] Failed to open CSV for append: /data_session_20261228_153240.csv
-[2026-12-28 15:33:14] [ERROR] Failed to open CSV for append: /data_session_20261228_153240.csv
-[2026-12-28 15:33:29] [ERROR] Failed to open CSV for append: /data_session_20261228_153240.csv
-[2026-12-28 15:33:44] [ERROR] Failed to open CSV for append: /data_session_20261228_153240.csv
-[2026-12-28 15:33:59] [ERROR] Failed to open CSV for append: /data_session_20261228_153240.csv
-[2026-12-28 15:34:14] [ERROR] Failed to open CSV for append: /data_session_20261228_153240.csv
-[uptime_0s] [INFO] === Booting D1 Mini BMP280 Logger v0.10 ===
+[uptime_0s] [ERROR] DS3231 RTC not found! Check wiring (D1=SCL, D2=SDA, 3V3, GND).
+[uptime_1s] [INFO] Created fallback CSV (BME280, RTC unset): /data_003.csv
+[uptime_1s] [ERROR] BME280 failed to initialize! Detected on bus: Unknown. Check sensor_type in /config.ini or wiring (D1=SCL, D2=SDA, 3V3, GND).
+[uptime_1s] [INFO] Wi-Fi disabled (Mode 0: Logger-Only low power).
+[uptime_1s] [ERROR] Skipping log: BME280 not initialized.
+[uptime_0s] [INFO] === Booting D1 Mini BME280 Logger v0.17 ===
 [uptime_0s] [INFO] --- I2C Bus Scanner Start ---
 [uptime_0s] [INFO] Found I2C device at 0x68 (DS3231 RTC confirmed on bus)
 [uptime_0s] [INFO] Found I2C device at 0x76 -> Chip ID 0x60 (BME280 - has humidity)
 [uptime_0s] [INFO] I2C Check -> RTC (0x68): SEEN | Sensor (0x76/0x77): SEEN
-[uptime_1s] [INFO] --- I2C Bus Scanner End ---
-[uptime_1s] [INFO] DS3231 RTC initialized OK (raw UTC clock: 2000-01-01 00:00:01)
-[uptime_1s] [INFO] DS3231 lost power — click 'Sync Time' in Web UI to set it.
-[uptime_1s] [INFO] Created fallback session CSV (BMP280, RTC unset): /data_session_001.csv
-[uptime_1s] [ERROR] BMP280 failed to initialize! Detected on bus: BME280 (0x60). Check sensor_type in /config.ini or wiring (D1=SCL, D2=SDA, 3V3, GND).
-[uptime_2s] [INFO] Connecting STA Wi-Fi: tinman (hostname: d1-bme280-logger)
-[uptime_10s] [INFO] STA Connected. IP: 172.16.20.214
-[uptime_10s] [ERROR] Skipping log: BMP280 not initialized.
-[uptime_25s] [ERROR] Skipping log: BMP280 not initialized.
-[uptime_40s] [ERROR] Skipping log: BMP280 not initialized.
-[uptime_55s] [ERROR] Skipping log: BMP280 not initialized.
-[uptime_70s] [ERROR] Skipping log: BMP280 not initialized.
-[uptime_85s] [ERROR] Skipping log: BMP280 not initialized.
-[uptime_100s] [ERROR] Skipping log: BMP280 not initialized.
-[uptime_115s] [ERROR] Skipping log: BMP280 not initialized.
-[uptime_123s] [INFO] Configuration updated via Web UI.
-[uptime_0s] [INFO] === Booting D1 Mini BME280 Logger v0.10 ===
-[uptime_0s] [INFO] --- I2C Bus Scanner Start ---
-[uptime_0s] [INFO] Found I2C device at 0x68 (DS3231 RTC confirmed on bus)
-[uptime_0s] [INFO] Found I2C device at 0x76 -> Chip ID 0x60 (BME280 - has humidity)
-[uptime_0s] [INFO] I2C Check -> RTC (0x68): SEEN | Sensor (0x76/0x77): SEEN
-[uptime_1s] [INFO] --- I2C Bus Scanner End ---
-[uptime_1s] [INFO] DS3231 RTC initialized OK (raw UTC clock: 2000-01-01 00:02:05)
-[uptime_1s] [INFO] DS3231 lost power — click 'Sync Time' in Web UI to set it.
-[uptime_1s] [INFO] Created fallback session CSV (BME280, RTC unset): /data_session_002.csv
+[uptime_0s] [INFO] --- I2C Bus Scanner End ---
+[uptime_1s] [ERROR] RTC sync (boot) skipped: invalid RTC date (2000-01-01 00:00:01). Click 'Sync Time' in Web UI.
+[uptime_1s] [INFO] Created fallback CSV (BME280, RTC unset): /data_004.csv
 [uptime_1s] [INFO] BME280 initialized OK (detected: BME280 (0x60))
-[uptime_2s] [INFO] Connecting STA Wi-Fi: tinman (hostname: d1-bme280-logger)
-[uptime_9s] [INFO] STA Connected. IP: 172.16.20.214
-[uptime_981s] [INFO] Deleted CSV file: /data_session_001.csv
-[uptime_1000s] [INFO] Deleted CSV file: /data_session_20261228_153240.csv
-[uptime_0s] [INFO] === Booting D1 Mini BME280 Logger v0.12 ===
+[uptime_1s] [INFO] Wi-Fi disabled (Mode 0: Logger-Only low power).
+[uptime_0s] [INFO] === Booting D1 Mini BME280 Logger v0.17 ===
 [uptime_0s] [INFO] --- I2C Bus Scanner Start ---
 [uptime_0s] [INFO] Found I2C device at 0x68 (DS3231 RTC confirmed on bus)
 [uptime_0s] [INFO] Found I2C device at 0x76 -> Chip ID 0x60 (BME280 - has humidity)
 [uptime_0s] [INFO] I2C Check -> RTC (0x68): SEEN | Sensor (0x76/0x77): SEEN
 [uptime_1s] [INFO] --- I2C Bus Scanner End ---
-[uptime_1s] [INFO] DS3231 RTC initialized OK (raw UTC clock: 2000-01-01 00:29:05)
-[uptime_1s] [INFO] DS3231 lost power — click 'Sync Time' in Web UI to set it.
-[uptime_1s] [INFO] Created fallback session CSV (BME280, RTC unset): /data_session_001.csv
+[uptime_1s] [ERROR] RTC sync (boot) skipped: invalid RTC date (2000-01-01 00:00:23). Click 'Sync Time' in Web UI.
+[uptime_1s] [INFO] Created fallback CSV (BME280, RTC unset): /data_005.csv
+[uptime_1s] [INFO] BME280 initialized OK (detected: BME280 (0x60))
+[uptime_1s] [INFO] Wi-Fi disabled (Mode 0: Logger-Only low power).
+[uptime_0s] [INFO] === Booting D1 Mini BME280 Logger v0.17 ===
+[uptime_0s] [INFO] --- I2C Bus Scanner Start ---
+[uptime_0s] [INFO] Found I2C device at 0x68 (DS3231 RTC confirmed on bus)
+[uptime_0s] [INFO] Found I2C device at 0x76 -> Chip ID 0x60 (BME280 - has humidity)
+[uptime_0s] [INFO] I2C Check -> RTC (0x68): SEEN | Sensor (0x76/0x77): SEEN
+[uptime_0s] [INFO] --- I2C Bus Scanner End ---
+[uptime_1s] [ERROR] RTC sync (boot) skipped: invalid RTC date (2000-01-01 00:00:01). Click 'Sync Time' in Web UI.
+[uptime_1s] [INFO] Created fallback CSV (BME280, RTC unset): /data_006.csv
+[uptime_1s] [INFO] BME280 initialized OK (detected: BME280 (0x60))
+[uptime_1s] [INFO] Wi-Fi disabled (Mode 0: Logger-Only low power).
+[uptime_39s] [INFO] AP Mode Active. SSID: D1-BME280-Logger IP: 192.168.4.1
+[uptime_47s] [INFO] Wi-Fi disabled (Mode 0: Logger-Only low power).
+[uptime_68s] [INFO] AP Mode Active. SSID: D1-BME280-Logger IP: 192.168.4.1
+[uptime_0s] [INFO] === Booting D1 Mini BME280 Logger v0.17 ===
+[uptime_0s] [INFO] --- I2C Bus Scanner Start ---
+[uptime_0s] [INFO] Found I2C device at 0x68 (DS3231 RTC confirmed on bus)
+[uptime_0s] [INFO] Found I2C device at 0x76 -> Chip ID 0x60 (BME280 - has humidity)
+[uptime_0s] [INFO] I2C Check -> RTC (0x68): SEEN | Sensor (0x76/0x77): SEEN
+[uptime_1s] [INFO] --- I2C Bus Scanner End ---
+[uptime_1s] [ERROR] RTC sync (boot) skipped: invalid RTC date (2000-01-01 00:02:49). Click 'Sync Time' in Web UI.
+[uptime_1s] [INFO] Created fallback CSV (BME280, RTC unset): /data_007.csv
+[uptime_1s] [INFO] BME280 initialized OK (detected: BME280 (0x60))
+[uptime_3s] [INFO] AP Mode Active. SSID: D1-BME280-Logger IP: 192.168.4.1
+[2026-12-29 12:41:18] [INFO] Time synced from client (local UTC+2.0): 2026-12-29 12:41:18 (active CSV unchanged: /data_007.csv)
+[2026-12-29 12:41:57] [INFO] Configuration updated via Web UI.
+[uptime_0s] [INFO] === Booting D1 Mini BME280 Logger v0.17 ===
+[uptime_0s] [INFO] --- I2C Bus Scanner Start ---
+[uptime_0s] [INFO] Found I2C device at 0x68 (DS3231 RTC confirmed on bus)
+[uptime_0s] [INFO] Found I2C device at 0x76 -> Chip ID 0x60 (BME280 - has humidity)
+[uptime_1s] [INFO] I2C Check -> RTC (0x68): SEEN | Sensor (0x76/0x77): SEEN
+[uptime_1s] [INFO] --- I2C Bus Scanner End ---
+[2026-12-29 12:42:00] [INFO] RTC sync (boot) OK -> local: 2026-12-29 12:42:00 (raw UTC: 2026-12-29 10:42:00)
+[2026-12-29 12:42:00] [INFO] Created CSV (BME280): /data_20261229_124200.csv
+[2026-12-29 12:42:00] [INFO] BME280 initialized OK (detected: BME280 (0x60))
+[2026-12-29 12:42:01] [INFO] AP Mode Active. SSID: D1-BME280-Logger IP: 192.168.4.1
+[2026-12-29 12:48:01] [INFO] Configuration updated via Web UI.
+[uptime_0s] [INFO] === Booting D1 Mini BME280 Logger v0.17 ===
+[uptime_0s] [INFO] --- I2C Bus Scanner Start ---
+[uptime_1s] [INFO] Found I2C device at 0x68 (DS3231 RTC confirmed on bus)
+[uptime_1s] [INFO] Found I2C device at 0x76 -> Chip ID 0x60 (BME280 - has humidity)
+[uptime_1s] [INFO] I2C Check -> RTC (0x68): SEEN | Sensor (0x76/0x77): SEEN
+[uptime_1s] [INFO] --- I2C Bus Scanner End ---
+[2026-12-29 12:49:49] [INFO] RTC sync (boot) OK -> local: 2026-12-29 12:49:49 (raw UTC: 2026-12-29 10:49:49)
+[2026-12-29 12:49:49] [INFO] Created CSV (BME280): /data_20261229_124949.csv
+[2026-12-29 12:49:49] [INFO] BME280 initialized OK (detected: BME280 (0x60))
+[2026-12-29 12:49:50] [INFO] AP Mode Active. SSID: D1-BME280-Logger IP: 192.168.4.1
+[2026-12-29 12:55:39] [INFO] Configuration updated via Web UI.
+[2026-12-29 12:55:55] [INFO] Configuration updated via Web UI.
+[uptime_0s] [INFO] === Booting D1 Mini BME280 Logger v0.17 ===
+[uptime_0s] [INFO] --- I2C Bus Scanner Start ---
+[uptime_0s] [INFO] Found I2C device at 0x68 (DS3231 RTC confirmed on bus)
+[uptime_0s] [INFO] Found I2C device at 0x76 -> Chip ID 0x60 (BME280 - has humidity)
+[uptime_1s] [INFO] I2C Check -> RTC (0x68): SEEN | Sensor (0x76/0x77): SEEN
+[uptime_1s] [INFO] --- I2C Bus Scanner End ---
+[2026-12-29 12:55:57] [INFO] RTC sync (boot) OK -> local: 2026-12-29 12:55:57 (raw UTC: 2026-12-29 10:55:57)
+[2026-12-29 12:55:57] [INFO] Created CSV (BME280): /data_20261229_125557.csv
+[2026-12-29 12:55:57] [INFO] BME280 initialized OK (detected: BME280 (0x60))
+[2026-12-29 12:55:57] [INFO] Connecting STA Wi-Fi: tinman (hostname: d1-bme280-logger)
+[2026-12-29 12:56:03] [INFO] STA Connected. IP: 172.16.20.215
+[2026-12-29 12:56:19] [INFO] Deleted CSV file: /data_001.csv
+[2026-12-29 12:56:23] [INFO] Deleted CSV file: /data_002.csv
+[2026-12-29 12:56:25] [INFO] Deleted CSV file: /data_004.csv
+[2026-12-29 12:56:27] [INFO] Deleted CSV file: /data_003.csv
+[2026-12-29 12:56:30] [INFO] Deleted CSV file: /data_005.csv
+[2026-12-29 12:56:32] [INFO] Deleted CSV file: /data_006.csv
+[2026-12-29 12:56:35] [INFO] Deleted CSV file: /data_007.csv
+[2026-12-29 12:56:38] [INFO] Deleted CSV file: /data_20261229_124200.csv
+[2026-12-29 13:11:04] [INFO] RTC sync (periodic) OK -> local: 2026-12-29 13:11:04 (raw UTC: 2026-12-29 11:11:04)
+[2026-12-29 13:26:04] [INFO] RTC sync (periodic) OK -> local: 2026-12-29 13:26:04 (raw UTC: 2026-12-29 11:26:04)
+[2026-12-29 13:41:04] [INFO] RTC sync (periodic) OK -> local: 2026-12-29 13:41:04 (raw UTC: 2026-12-29 11:41:04)
+[2026-12-29 13:56:04] [INFO] RTC sync (periodic) OK -> local: 2026-12-29 13:56:04 (raw UTC: 2026-12-29 11:56:04)
+[uptime_0s] [INFO] === Booting D1 Mini BME280 Logger v0.17 ===
+[uptime_0s] [INFO] --- I2C Bus Scanner Start ---
+[uptime_0s] [INFO] Found I2C device at 0x68 (DS3231 RTC confirmed on bus)
+[uptime_0s] [INFO] Found I2C device at 0x76 -> Chip ID 0x60 (BME280 - has humidity)
+[uptime_0s] [INFO] I2C Check -> RTC (0x68): SEEN | Sensor (0x76/0x77): SEEN
+[uptime_0s] [INFO] --- I2C Bus Scanner End ---
+[uptime_1s] [ERROR] RTC sync (boot) skipped: invalid RTC date (2000-01-01 00:00:01). Click 'Sync Time' in Web UI.
+[uptime_1s] [INFO] Created fallback CSV (BME280, RTC unset): /data_001.csv
+[uptime_1s] [INFO] BME280 initialized OK (detected: BME280 (0x60))
+[uptime_1s] [INFO] Connecting STA Wi-Fi: tinman (hostname: d1-bme280-logger)
+[uptime_6s] [INFO] STA Connected. IP: 172.16.20.215
+[uptime_906s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:15:06). Click 'Sync Time' in Web UI.
+[uptime_921s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:15:21). Click 'Sync Time' in Web UI.
+[uptime_936s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:15:36). Click 'Sync Time' in Web UI.
+[uptime_951s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:15:51). Click 'Sync Time' in Web UI.
+[uptime_966s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:16:06). Click 'Sync Time' in Web UI.
+[uptime_981s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:16:21). Click 'Sync Time' in Web UI.
+[uptime_996s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:16:36). Click 'Sync Time' in Web UI.
+[uptime_1011s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:16:51). Click 'Sync Time' in Web UI.
+[uptime_1026s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:17:06). Click 'Sync Time' in Web UI.
+[uptime_1041s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:17:21). Click 'Sync Time' in Web UI.
+[uptime_1056s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:17:36). Click 'Sync Time' in Web UI.
+[uptime_1071s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:17:51). Click 'Sync Time' in Web UI.
+[uptime_1086s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:18:06). Click 'Sync Time' in Web UI.
+[uptime_1101s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:18:21). Click 'Sync Time' in Web UI.
+[uptime_1116s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:18:36). Click 'Sync Time' in Web UI.
+[uptime_1131s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:18:51). Click 'Sync Time' in Web UI.
+[uptime_1146s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:19:06). Click 'Sync Time' in Web UI.
+[uptime_1161s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:19:21). Click 'Sync Time' in Web UI.
+[uptime_1176s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:19:36). Click 'Sync Time' in Web UI.
+[uptime_1191s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:19:51). Click 'Sync Time' in Web UI.
+[uptime_1206s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:20:06). Click 'Sync Time' in Web UI.
+[uptime_1221s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:20:21). Click 'Sync Time' in Web UI.
+[uptime_1236s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:20:36). Click 'Sync Time' in Web UI.
+[uptime_1251s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:20:51). Click 'Sync Time' in Web UI.
+[uptime_1266s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:21:06). Click 'Sync Time' in Web UI.
+[uptime_1281s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:21:21). Click 'Sync Time' in Web UI.
+[uptime_1296s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:21:36). Click 'Sync Time' in Web UI.
+[uptime_1311s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:21:51). Click 'Sync Time' in Web UI.
+[uptime_1326s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:22:06). Click 'Sync Time' in Web UI.
+[uptime_1341s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:22:21). Click 'Sync Time' in Web UI.
+[uptime_1356s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:22:36). Click 'Sync Time' in Web UI.
+[uptime_1371s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:22:51). Click 'Sync Time' in Web UI.
+[uptime_1386s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:23:06). Click 'Sync Time' in Web UI.
+[uptime_1401s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:23:21). Click 'Sync Time' in Web UI.
+[uptime_1416s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:23:36). Click 'Sync Time' in Web UI.
+[uptime_1431s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:23:51). Click 'Sync Time' in Web UI.
+[uptime_1446s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:24:06). Click 'Sync Time' in Web UI.
+[uptime_1461s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:24:21). Click 'Sync Time' in Web UI.
+[uptime_1476s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:24:36). Click 'Sync Time' in Web UI.
+[uptime_1491s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:24:51). Click 'Sync Time' in Web UI.
+[uptime_1506s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:25:06). Click 'Sync Time' in Web UI.
+[uptime_1521s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:25:21). Click 'Sync Time' in Web UI.
+[uptime_1536s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:25:36). Click 'Sync Time' in Web UI.
+[uptime_1551s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:25:51). Click 'Sync Time' in Web UI.
+[uptime_1566s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:26:06). Click 'Sync Time' in Web UI.
+[uptime_1581s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:26:21). Click 'Sync Time' in Web UI.
+[uptime_1596s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:26:36). Click 'Sync Time' in Web UI.
+[uptime_1611s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:26:51). Click 'Sync Time' in Web UI.
+[uptime_1626s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:27:06). Click 'Sync Time' in Web UI.
+[uptime_1641s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:27:21). Click 'Sync Time' in Web UI.
+[uptime_1656s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:27:36). Click 'Sync Time' in Web UI.
+[uptime_1671s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:27:51). Click 'Sync Time' in Web UI.
+[uptime_1686s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:28:06). Click 'Sync Time' in Web UI.
+[uptime_1701s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:28:21). Click 'Sync Time' in Web UI.
+[uptime_1716s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:28:36). Click 'Sync Time' in Web UI.
+[uptime_1731s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:28:51). Click 'Sync Time' in Web UI.
+[uptime_1746s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:29:06). Click 'Sync Time' in Web UI.
+[uptime_1761s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:29:21). Click 'Sync Time' in Web UI.
+[uptime_1776s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:29:36). Click 'Sync Time' in Web UI.
+[uptime_1791s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:29:51). Click 'Sync Time' in Web UI.
+[uptime_1806s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:30:06). Click 'Sync Time' in Web UI.
+[uptime_1821s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:30:21). Click 'Sync Time' in Web UI.
+[uptime_1836s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:30:36). Click 'Sync Time' in Web UI.
+[uptime_1851s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:30:51). Click 'Sync Time' in Web UI.
+[uptime_1866s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:31:06). Click 'Sync Time' in Web UI.
+[uptime_1881s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:31:21). Click 'Sync Time' in Web UI.
+[uptime_1896s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:31:36). Click 'Sync Time' in Web UI.
+[uptime_1911s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:31:51). Click 'Sync Time' in Web UI.
+[uptime_1926s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:32:06). Click 'Sync Time' in Web UI.
+[uptime_1941s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:32:21). Click 'Sync Time' in Web UI.
+[uptime_1956s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:32:36). Click 'Sync Time' in Web UI.
+[uptime_1971s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:32:51). Click 'Sync Time' in Web UI.
+[uptime_1986s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:33:06). Click 'Sync Time' in Web UI.
+[uptime_2001s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:33:21). Click 'Sync Time' in Web UI.
+[uptime_2016s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:33:36). Click 'Sync Time' in Web UI.
+[uptime_2031s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:33:51). Click 'Sync Time' in Web UI.
+[uptime_2046s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:34:06). Click 'Sync Time' in Web UI.
+[uptime_2061s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:34:21). Click 'Sync Time' in Web UI.
+[uptime_2076s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:34:36). Click 'Sync Time' in Web UI.
+[uptime_2091s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:34:51). Click 'Sync Time' in Web UI.
+[uptime_2106s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:35:06). Click 'Sync Time' in Web UI.
+[uptime_2121s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:35:21). Click 'Sync Time' in Web UI.
+[uptime_2136s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:35:36). Click 'Sync Time' in Web UI.
+[uptime_2151s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:35:51). Click 'Sync Time' in Web UI.
+[uptime_2166s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:36:06). Click 'Sync Time' in Web UI.
+[uptime_2181s] [ERROR] RTC sync (periodic) skipped: invalid RTC date (2000-01-01 00:36:21). Click 'Sync Time' in Web UI.
+[2026-12-29 14:55:40] [INFO] Time synced from client (local UTC+2.0): 2026-12-29 14:55:40 (active CSV unchanged: /data_001.csv)
+[2026-12-29 14:55:47] [INFO] Time synced from client (local UTC+2.0): 2026-12-29 14:55:47 (active CSV unchanged: /data_001.csv)
+[2026-12-29 14:55:50] [INFO] Time synced from client (local UTC+2.0): 2026-12-29 14:55:50 (active CSV unchanged: /data_001.csv)
+[2026-12-29 14:55:53] [INFO] Time synced from client (local UTC+2.0): 2026-12-29 14:55:53 (active CSV unchanged: /data_001.csv)
+[2026-12-29 15:11:00] [INFO] RTC sync (periodic) OK -> local: 2026-12-29 15:11:00 (raw UTC: 2026-12-29 13:11:00)
+[2026-12-29 15:26:00] [INFO] RTC sync (periodic) OK -> local: 2026-12-29 15:26:00 (raw UTC: 2026-12-29 13:26:00)
+[2026-12-29 15:41:00] [INFO] RTC sync (periodic) OK -> local: 2026-12-29 15:41:00 (raw UTC: 2026-12-29 13:41:00)
+[2026-12-29 15:54:20] [INFO] Wi-Fi disabled (Mode 0: Logger-Only low power).
+[2026-12-29 15:54:30] [INFO] Connecting STA Wi-Fi: tinman (hostname: d1-bme280-logger)
+[2026-12-29 15:54:34] [INFO] STA Connected. IP: 172.16.20.215
+[2026-12-29 15:56:00] [INFO] RTC sync (periodic) OK -> local: 2026-12-29 15:56:00 (raw UTC: 2026-12-29 13:56:00)
+[2026-12-29 16:11:00] [INFO] RTC sync (periodic) OK -> local: 2026-12-29 16:11:00 (raw UTC: 2026-12-29 14:11:00)
+[2026-12-29 16:26:00] [INFO] RTC sync (periodic) OK -> local: 2026-12-29 16:26:00 (raw UTC: 2026-12-29 14:26:00)
+[2026-12-29 16:41:00] [INFO] RTC sync (periodic) OK -> local: 2026-12-29 16:41:00 (raw UTC: 2026-12-29 14:41:00)
+[2026-12-29 16:56:00] [INFO] RTC sync (periodic) OK -> local: 2026-12-29 16:56:00 (raw UTC: 2026-12-29 14:56:00)
+[2026-12-29 17:11:00] [INFO] RTC sync (periodic) OK -> local: 2026-12-29 17:11:00 (raw UTC: 2026-12-29 15:11:00)
+[2026-12-29 17:26:00] [INFO] RTC sync (periodic) OK -> local: 2026-12-29 17:26:00 (raw UTC: 2026-12-29 15:26:00)
+[2026-12-29 17:41:00] [INFO] RTC sync (periodic) OK -> local: 2026-12-29 17:41:00 (raw UTC: 2026-12-29 15:41:00)
+[2026-12-29 17:56:00] [INFO] RTC sync (periodic) OK -> local: 2026-12-29 17:56:00 (raw UTC: 2026-12-29 15:56:00)
+[2026-12-29 18:11:00] [INFO] RTC sync (periodic) OK -> local: 2026-12-29 18:11:00 (raw UTC: 2026-12-29 16:11:00)
+[uptime_0s] [INFO] === Booting D1 Mini BME280 Logger v0.17 ===
+[uptime_0s] [INFO] --- I2C Bus Scanner Start ---
+[uptime_0s] [INFO] Found I2C device at 0x68 (DS3231 RTC confirmed on bus)
+[uptime_1s] [INFO] Found I2C device at 0x76 -> Chip ID 0x60 (BME280 - has humidity)
+[uptime_1s] [INFO] I2C Check -> RTC (0x68): SEEN | Sensor (0x76/0x77): SEEN
+[uptime_1s] [INFO] --- I2C Bus Scanner End ---
+[uptime_1s] [ERROR] RTC sync (boot) skipped: invalid RTC date (2000-01-01 00:00:01). Click 'Sync Time' in Web UI.
+[uptime_1s] [INFO] Created fallback CSV (BME280, RTC unset): /data_002.csv
 [uptime_2s] [INFO] BME280 initialized OK (detected: BME280 (0x60))
 [uptime_2s] [INFO] Connecting STA Wi-Fi: tinman (hostname: d1-bme280-logger)
-[uptime_10s] [INFO] STA Connected. IP: 172.16.20.214
-[2026-12-28 16:05:55] [INFO] Time synced from client (local UTC+2.0): 2026-12-28 16:05:55
-[2026-12-28 16:05:55] [INFO] Renamed active CSV to /data_session_20261228_160555.csv
-[2026-12-28 16:05:55] [ERROR] Failed to open CSV for append: /data_session_20261228_160555.csv
-[2026-12-28 16:06:10] [ERROR] Failed to open CSV for append: /data_session_20261228_160555.csv
-[2026-12-28 16:06:25] [ERROR] Failed to open CSV for append: /data_session_20261228_160555.csv
-[2026-12-28 16:06:40] [ERROR] Failed to open CSV for append: /data_session_20261228_160555.csv
-[2026-12-28 16:06:55] [ERROR] Failed to open CSV for append: /data_session_20261228_160555.csv
-[2026-12-28 16:07:10] [ERROR] Failed to open CSV for append: /data_session_20261228_160555.csv
-[2026-12-28 16:07:25] [ERROR] Failed to open CSV for append: /data_session_20261228_160555.csv
-[2026-12-28 16:07:40] [ERROR] Failed to open CSV for append: /data_session_20261228_160555.csv
-[2026-12-28 16:07:55] [ERROR] Failed to open CSV for append: /data_session_20261228_160555.csv
-[2026-12-28 16:08:10] [ERROR] Failed to open CSV for append: /data_session_20261228_160555.csv
-[2026-12-28 16:08:25] [ERROR] Failed to open CSV for append: /data_session_20261228_160555.csv
-[2026-12-28 16:08:40] [ERROR] Failed to open CSV for append: /data_session_20261228_160555.csv
-[2026-12-28 16:08:55] [ERROR] Failed to open CSV for append: /data_session_20261228_160555.csv
-[2026-12-28 16:09:10] [ERROR] Failed to open CSV for append: /data_session_20261228_160555.csv
-[2026-12-28 16:09:25] [ERROR] Failed to open CSV for append: /data_session_20261228_160555.csv
-[2026-12-28 16:09:40] [ERROR] Failed to open CSV for append: /data_session_20261228_160555.csv
-[2026-12-28 16:09:55] [ERROR] Failed to open CSV for append: /data_session_20261228_160555.csv
-[2026-12-28 16:10:10] [ERROR] Failed to open CSV for append: /data_session_20261228_160555.csv
-[2026-12-28 16:10:25] [ERROR] Failed to open CSV for append: /data_session_20261228_160555.csv
-[2026-12-28 16:10:40] [ERROR] Failed to open CSV for append: /data_session_20261228_160555.csv
-[2026-12-28 16:10:55] [ERROR] Failed to open CSV for append: /data_session_20261228_160555.csv
-[2026-12-28 16:11:10] [ERROR] Failed to open CSV for append: /data_session_20261228_160555.csv
-[2026-12-28 16:11:25] [ERROR] Failed to open CSV for append: /data_session_20261228_160555.csv
-[uptime_0s] [INFO] === Booting D1 Mini BME280 Logger v0.13 ===
+[uptime_6s] [INFO] STA Connected. IP: 172.16.20.215
+[uptime_0s] [INFO] === Booting D1 Mini BME280 Logger v0.17.1 ===
 [uptime_0s] [INFO] --- I2C Bus Scanner Start ---
 [uptime_0s] [INFO] Found I2C device at 0x68 (DS3231 RTC confirmed on bus)
 [uptime_0s] [INFO] Found I2C device at 0x76 -> Chip ID 0x60 (BME280 - has humidity)
 [uptime_1s] [INFO] I2C Check -> RTC (0x68): SEEN | Sensor (0x76/0x77): SEEN
 [uptime_1s] [INFO] --- I2C Bus Scanner End ---
-[uptime_1s] [INFO] DS3231 RTC initialized OK (raw UTC clock: 2026-12-28 14:11:40)
-[2026-12-28 16:11:40] [INFO] RTC time loaded (local): 2026-12-28 16:11:40
-[2026-12-28 16:11:40] [INFO] Created session CSV (BME280): /data_session_20261228_161140.csv
-[2026-12-28 16:11:40] [INFO] BME280 initialized OK (detected: BME280 (0x60))
-[2026-12-28 16:11:40] [INFO] Connecting STA Wi-Fi: tinman (hostname: d1-bme280-logger)
-[2026-12-28 16:11:54] [INFO] STA Connected. IP: 172.16.20.214
-[2026-12-28 16:11:54] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:12:09] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:12:24] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:12:39] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:12:54] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:13:09] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:13:24] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:13:39] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:13:54] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:14:09] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:14:24] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:14:39] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:14:54] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:15:09] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:15:24] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:15:39] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:15:54] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:16:09] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:16:24] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:16:39] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:16:54] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:17:09] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:17:24] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:17:39] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:17:54] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:18:09] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:18:24] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:18:39] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:18:54] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:19:09] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:19:24] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:19:39] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:19:54] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:20:09] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:20:24] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:20:39] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:20:54] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:21:09] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:21:24] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:21:39] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:21:54] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:22:09] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:22:24] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:22:39] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:22:54] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:23:09] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:23:24] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:23:39] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:23:54] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:24:09] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:24:24] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:24:39] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:24:54] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:25:09] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:25:24] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:25:39] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:25:54] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:26:09] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:26:24] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:26:39] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:26:54] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:27:09] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:27:24] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:27:39] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:27:54] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:28:09] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:28:24] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:28:39] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:28:54] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:29:09] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:29:24] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:29:39] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:29:54] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:30:09] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:30:24] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:30:39] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:30:54] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:31:09] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:31:24] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:31:39] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:31:54] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:32:09] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:32:24] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:32:39] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:32:54] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:33:09] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:33:24] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:33:39] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:33:54] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:34:09] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:34:24] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:34:39] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:34:54] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:35:09] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:35:24] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:35:39] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:35:54] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:36:09] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:36:24] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:36:39] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:36:54] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:37:09] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:37:24] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:37:39] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:37:54] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:38:09] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[2026-12-28 16:38:24] [ERROR] Failed to open CSV for append: /data_session_20261228_161140.csv
-[uptime_0s] [INFO] === Booting D1 Mini BME280 Logger v0.15 ===
+[uptime_1s] [ERROR] RTC sync (boot) skipped: invalid RTC date (2000-01-01 00:06:18). Click 'Sync Time' in Web UI.
+[uptime_1s] [INFO] Startup supply voltage (5V pin / A0 divider): 0.03 V
+[uptime_1s] [ERROR] RTC time not valid at boot: CSV creation deferred. Click 'Sync Time (Sets RTC)' or fix RTC/CR2032.
+[uptime_2s] [INFO] BME280 initialized OK (detected: BME280 (0x60))
+[uptime_2s] [INFO] Connecting STA Wi-Fi: tinman (hostname: d1-bme280-logger)
+[uptime_10s] [INFO] STA Connected. IP: 172.16.20.215
+[uptime_10s] [ERROR] RTC sync (retry) skipped: invalid RTC date (2000-01-01 00:06:27). Click 'Sync Time' in Web UI.
+[uptime_10s] [ERROR] Skipping log: RTC time not valid; CSV file not created yet.
+[uptime_25s] [ERROR] RTC sync (retry) skipped: invalid RTC date (2000-01-01 00:06:42). Click 'Sync Time' in Web UI.
+[uptime_26s] [ERROR] Skipping log: RTC time not valid; CSV file not created yet.
+[uptime_40s] [ERROR] RTC sync (retry) skipped: invalid RTC date (2000-01-01 00:06:57). Click 'Sync Time' in Web UI.
+[uptime_41s] [ERROR] Skipping log: RTC time not valid; CSV file not created yet.
+[uptime_55s] [ERROR] RTC sync (retry) skipped: invalid RTC date (2000-01-01 00:07:12). Click 'Sync Time' in Web UI.
+[uptime_56s] [ERROR] Skipping log: RTC time not valid; CSV file not created yet.
+[2026-12-29 18:43:46] [INFO] Created CSV (BME280): /data_20261229_184346.csv
+[2026-12-29 18:43:46] [INFO] Time synced from client (local UTC+2.0): 2026-12-29 18:43:46 (active CSV: /data_20261229_184346.csv)
+[2026-12-29 18:58:59] [INFO] RTC sync (periodic) OK -> local: 2026-12-29 18:58:59 (raw UTC: 2026-12-29 16:58:59)
+[uptime_0s] [INFO] === Booting D1 Mini BME280 Logger v0.17.1 ===
+[uptime_0s] [INFO] --- I2C Bus Scanner Start ---
+[uptime_0s] [INFO] Found I2C device at 0x68 (DS3231 RTC confirmed on bus)
+[uptime_0s] [INFO] Found I2C device at 0x76 -> Chip ID 0x60 (BME280 - has humidity)
+[uptime_0s] [INFO] I2C Check -> RTC (0x68): SEEN | Sensor (0x76/0x77): SEEN
+[uptime_0s] [INFO] --- I2C Bus Scanner End ---
+[uptime_1s] [ERROR] RTC sync (boot) skipped: invalid RTC date (2000-01-01 00:00:01). Click 'Sync Time' in Web UI.
+[uptime_1s] [INFO] Startup supply voltage (5V pin / A0 divider): 0.03 V
+[uptime_1s] [ERROR] RTC time not valid at boot: CSV creation deferred. Click 'Sync Time (Sets RTC)' or fix RTC/CR2032.
+[uptime_1s] [INFO] BME280 initialized OK (detected: BME280 (0x60))
+[uptime_1s] [INFO] Connecting STA Wi-Fi: tinman (hostname: d1-bme280-logger)
+[uptime_7s] [INFO] STA Connected. IP: 172.16.20.215
+[uptime_7s] [ERROR] RTC sync (retry) skipped: invalid RTC date (2000-01-01 00:00:07). Click 'Sync Time' in Web UI.
+[uptime_7s] [ERROR] Skipping log: RTC time not valid; CSV file not created yet.
+[uptime_0s] [INFO] === Booting D1 Mini BME280 Logger v0.17.1 ===
 [uptime_0s] [INFO] --- I2C Bus Scanner Start ---
 [uptime_0s] [INFO] Found I2C device at 0x68 (DS3231 RTC confirmed on bus)
 [uptime_0s] [INFO] Found I2C device at 0x76 -> Chip ID 0x60 (BME280 - has humidity)
 [uptime_0s] [INFO] I2C Check -> RTC (0x68): SEEN | Sensor (0x76/0x77): SEEN
 [uptime_1s] [INFO] --- I2C Bus Scanner End ---
-[uptime_1s] [INFO] DS3231 RTC initialized OK (raw UTC clock: 2026-12-28 14:38:36)
-[2026-12-28 16:38:36] [INFO] RTC time loaded (local): 2026-12-28 16:38:36
-[2026-12-28 16:38:36] [INFO] Created CSV (BME280): /data_20261228_163836.csv
-[2026-12-28 16:38:36] [INFO] BME280 initialized OK (detected: BME280 (0x60))
-[2026-12-28 16:38:36] [INFO] Connecting STA Wi-Fi: tinman (hostname: d1-bme280-logger)
-[2026-12-28 16:38:44] [INFO] STA Connected. IP: 172.16.20.214
-[2026-12-28 16:40:45] [INFO] Time synced from client (local UTC+2.0): 2026-12-28 16:40:45
-[uptime_0s] [INFO] === Booting D1 Mini BME280 Logger v0.16 ===
+[uptime_1s] [ERROR] RTC sync (boot) skipped: invalid RTC date (2000-01-01 00:00:01). Click 'Sync Time' in Web UI.
+[uptime_1s] [INFO] Startup supply voltage (5V pin / A0 divider): 0.03 V
+[uptime_1s] [ERROR] RTC time not valid at boot: CSV creation deferred. Click 'Sync Time (Sets RTC)' or fix RTC/CR2032.
+[uptime_1s] [INFO] BME280 initialized OK (detected: BME280 (0x60))
+[uptime_1s] [INFO] Connecting STA Wi-Fi: tinman (hostname: d1-bme280-logger)
+[uptime_6s] [INFO] STA Connected. IP: 172.16.20.215
+[uptime_6s] [ERROR] RTC sync (retry) skipped: invalid RTC date (2000-01-01 00:00:06). Click 'Sync Time' in Web UI.
+[uptime_6s] [ERROR] Skipping log: RTC time not valid; CSV file not created yet.
+[uptime_21s] [ERROR] RTC sync (retry) skipped: invalid RTC date (2000-01-01 00:00:21). Click 'Sync Time' in Web UI.
+[uptime_21s] [ERROR] Skipping log: RTC time not valid; CSV file not created yet.
+[2026-12-29 19:14:56] [INFO] Created CSV (BME280): /data_20261229_191456.csv
+[2026-12-29 19:14:56] [INFO] Time synced from client (local UTC+2.0): 2026-12-29 19:14:56 (active CSV: /data_20261229_191456.csv)
+[uptime_0s] [INFO] === Booting D1 Mini BME280 Logger v0.17.1 ===
+[uptime_0s] [INFO] --- I2C Bus Scanner Start ---
+[uptime_0s] [INFO] Found I2C device at 0x68 (DS3231 RTC confirmed on bus)
+[uptime_0s] [INFO] Found I2C device at 0x76 -> Chip ID 0x60 (BME280 - has humidity)
+[uptime_0s] [INFO] I2C Check -> RTC (0x68): SEEN | Sensor (0x76/0x77): SEEN
+[uptime_0s] [INFO] --- I2C Bus Scanner End ---
+[uptime_1s] [ERROR] RTC sync (boot) skipped: invalid RTC date (2000-01-01 00:00:01). Click 'Sync Time' in Web UI.
+[uptime_1s] [INFO] Startup supply voltage (5V pin / A0 divider): 0.03 V
+[uptime_1s] [ERROR] RTC time not valid at boot: CSV creation deferred. Click 'Sync Time (Sets RTC)' or fix RTC/CR2032.
+[uptime_1s] [INFO] BME280 initialized OK (detected: BME280 (0x60))
+[uptime_1s] [INFO] Connecting STA Wi-Fi: tinman (hostname: d1-bme280-logger)
+[uptime_9s] [INFO] STA Connected. IP: 172.16.20.215
+[uptime_9s] [ERROR] RTC sync (retry) skipped: invalid RTC date (2000-01-01 00:00:09). Click 'Sync Time' in Web UI.
+[uptime_9s] [ERROR] Skipping log: RTC time not valid; CSV file not created yet.
+[2026-12-29 19:18:45] [INFO] Created CSV (BME280): /data_20261229_191845.csv
+[2026-12-29 19:18:45] [INFO] Time synced from client (local UTC+2.0): 2026-12-29 19:18:45 (active CSV: /data_20261229_191845.csv)
+[uptime_0s] [INFO] === Booting D1 Mini BME280 Logger v0.17.1 ===
 [uptime_0s] [INFO] --- I2C Bus Scanner Start ---
 [uptime_0s] [INFO] Found I2C device at 0x68 (DS3231 RTC confirmed on bus)
 [uptime_0s] [INFO] Found I2C device at 0x76 -> Chip ID 0x60 (BME280 - has humidity)
 [uptime_0s] [INFO] I2C Check -> RTC (0x68): SEEN | Sensor (0x76/0x77): SEEN
 [uptime_1s] [INFO] --- I2C Bus Scanner End ---
-[2026-12-28 16:46:09] [INFO] RTC sync (boot) OK -> local: 2026-12-28 16:46:09 (raw UTC: 2026-12-28 14:46:09)
-[2026-12-28 16:46:09] [INFO] Created CSV (BME280): /data_20261228_164609.csv
-[2026-12-28 16:46:09] [INFO] BME280 initialized OK (detected: BME280 (0x60))
-[2026-12-28 16:46:09] [INFO] Connecting STA Wi-Fi: tinman (hostname: d1-bme280-logger)
-[2026-12-28 16:46:16] [INFO] STA Connected. IP: 172.16.20.214
-[2026-12-28 16:48:10] [INFO] Deleted CSV file: /data_session_20261228_160555.csv
-[2026-12-28 16:48:16] [INFO] Deleted CSV file: /data_session_002.csv
-[2026-12-28 16:48:34] [INFO] Configuration updated via Web UI.
-[2026-12-28 16:48:46] [INFO] RTC sync (periodic) OK -> local: 2026-12-28 16:48:46 (raw UTC: 2026-12-28 14:48:46)
+[2026-12-29 19:19:10] [INFO] RTC sync (boot) OK -> local: 2026-12-29 19:19:10 (raw UTC: 2026-12-29 17:19:10)
+[2026-12-29 19:19:10] [INFO] Startup supply voltage (5V pin / A0 divider): 0.03 V
+[2026-12-29 19:19:10] [INFO] Created CSV (BME280): /data_20261229_191910.csv
+[2026-12-29 19:19:10] [INFO] BME280 initialized OK (detected: BME280 (0x60))
+[2026-12-29 19:19:11] [INFO] Connecting STA Wi-Fi: tinman (hostname: d1-bme280-logger)
+[2026-12-29 19:19:18] [INFO] STA Connected. IP: 172.16.20.215
+[uptime_0s] [INFO] === Booting D1 Mini BME280 Logger v0.17.2 ===
+[uptime_0s] [INFO] --- I2C Bus Scanner Start ---
+[uptime_0s] [INFO] Found I2C device at 0x68 (DS3231 RTC confirmed on bus)
+[uptime_0s] [INFO] Found I2C device at 0x76 -> Chip ID 0x60 (BME280 - has humidity)
+[uptime_1s] [INFO] I2C Check -> RTC (0x68): SEEN | Sensor (0x76/0x77): SEEN
+[uptime_1s] [INFO] --- I2C Bus Scanner End ---
+[uptime_1s] [INFO] RTC confirmed: DS3231 at 0x68 | OSF/lostPower flag=clear | RTC time=valid | coin-cell voltage: not measurable by DS3231 (measure CR2032 directly)
+[2026-12-29 19:30:50] [INFO] RTC sync (boot) OK -> local: 2026-12-29 19:30:50 (raw UTC: 2026-12-29 17:30:50)
+[2026-12-29 19:30:50] [INFO] Startup supply voltage (5V pin / A0 divider): 0.03 V
+[2026-12-29 19:30:50] [INFO] Created CSV (BME280): /data_20261229_193050.csv
+[2026-12-29 19:30:50] [INFO] BME280 initialized OK (detected: BME280 (0x60))
+[2026-12-29 19:30:51] [INFO] Connecting STA Wi-Fi: tinman (hostname: d1-bme280-logger)
+[2026-12-29 19:31:05] [INFO] STA Connected. IP: 172.16.20.215
+[2026-12-29 19:46:05] [INFO] RTC sync (periodic) OK -> local: 2026-12-29 19:46:05 (raw UTC: 2026-12-29 17:46:05)
+[2026-12-29 20:01:05] [INFO] RTC sync (periodic) OK -> local: 2026-12-29 20:01:05 (raw UTC: 2026-12-29 18:01:05)
+[2026-12-29 20:16:05] [INFO] RTC sync (periodic) OK -> local: 2026-12-29 20:16:05 (raw UTC: 2026-12-29 18:16:05)
+[2026-12-29 20:31:06] [INFO] RTC sync (periodic) OK -> local: 2026-12-29 20:31:06 (raw UTC: 2026-12-29 18:31:06)
+[2026-12-29 20:46:06] [INFO] RTC sync (periodic) OK -> local: 2026-12-29 20:46:06 (raw UTC: 2026-12-29 18:46:06)
+[2026-12-29 21:01:06] [INFO] RTC sync (periodic) OK -> local: 2026-12-29 21:01:06 (raw UTC: 2026-12-29 19:01:06)
+[2026-12-29 21:16:06] [INFO] RTC sync (periodic) OK -> local: 2026-12-29 21:16:06 (raw UTC: 2026-12-29 19:16:06)
+[2026-12-29 21:31:06] [INFO] RTC sync (periodic) OK -> local: 2026-12-29 21:31:06 (raw UTC: 2026-12-29 19:31:06)
+[2026-12-29 21:46:06] [INFO] RTC sync (periodic) OK -> local: 2026-12-29 21:46:06 (raw UTC: 2026-12-29 19:46:06)
+[2026-12-29 22:01:06] [INFO] RTC sync (periodic) OK -> local: 2026-12-29 22:01:06 (raw UTC: 2026-12-29 20:01:06)
+[2026-12-29 22:16:06] [INFO] RTC sync (periodic) OK -> local: 2026-12-29 22:16:06 (raw UTC: 2026-12-29 20:16:06)
+[2026-12-29 22:31:06] [INFO] RTC sync (periodic) OK -> local: 2026-12-29 22:31:06 (raw UTC: 2026-12-29 20:31:06)
+[2026-12-29 22:46:06] [INFO] RTC sync (periodic) OK -> local: 2026-12-29 22:46:06 (raw UTC: 2026-12-29 20:46:06)
+[2026-12-29 23:01:06] [INFO] RTC sync (periodic) OK -> local: 2026-12-29 23:01:06 (raw UTC: 2026-12-29 21:01:06)
+[2026-12-29 23:16:06] [INFO] RTC sync (periodic) OK -> local: 2026-12-29 23:16:06 (raw UTC: 2026-12-29 21:16:06)
+[2026-12-29 23:31:06] [INFO] RTC sync (periodic) OK -> local: 2026-12-29 23:31:06 (raw UTC: 2026-12-29 21:31:06)
+[2026-12-29 23:46:06] [INFO] RTC sync (periodic) OK -> local: 2026-12-29 23:46:06 (raw UTC: 2026-12-29 21:46:06)
+[2026-12-30 00:01:06] [INFO] RTC sync (periodic) OK -> local: 2026-12-30 00:01:06 (raw UTC: 2026-12-29 22:01:06)
+[2026-12-30 00:16:06] [INFO] RTC sync (periodic) OK -> local: 2026-12-30 00:16:06 (raw UTC: 2026-12-29 22:16:06)
+[2026-12-30 00:31:06] [INFO] RTC sync (periodic) OK -> local: 2026-12-30 00:31:06 (raw UTC: 2026-12-29 22:31:06)
+[2026-12-30 00:46:06] [INFO] RTC sync (periodic) OK -> local: 2026-12-30 00:46:06 (raw UTC: 2026-12-29 22:46:06)
+[2026-12-30 01:01:06] [INFO] RTC sync (periodic) OK -> local: 2026-12-30 01:01:06 (raw UTC: 2026-12-29 23:01:06)
+[2026-12-30 01:16:06] [INFO] RTC sync (periodic) OK -> local: 2026-12-30 01:16:06 (raw UTC: 2026-12-29 23:16:06)
+[2026-12-30 01:31:06] [INFO] RTC sync (periodic) OK -> local: 2026-12-30 01:31:06 (raw UTC: 2026-12-29 23:31:06)
+[2026-12-30 01:46:06] [INFO] RTC sync (periodic) OK -> local: 2026-12-30 01:46:06 (raw UTC: 2026-12-29 23:46:06)
+[2026-12-30 02:01:06] [INFO] RTC sync (periodic) OK -> local: 2026-12-30 02:01:06 (raw UTC: 2026-12-30 00:01:06)
+[2026-12-30 02:16:06] [INFO] RTC sync (periodic) OK -> local: 2026-12-30 02:16:06 (raw UTC: 2026-12-30 00:16:06)
+[2026-12-30 02:31:07] [INFO] RTC sync (periodic) OK -> local: 2026-12-30 02:31:07 (raw UTC: 2026-12-30 00:31:07)
+[2026-12-30 02:46:07] [INFO] RTC sync (periodic) OK -> local: 2026-12-30 02:46:07 (raw UTC: 2026-12-30 00:46:07)
+[2026-12-30 03:01:07] [INFO] RTC sync (periodic) OK -> local: 2026-12-30 03:01:07 (raw UTC: 2026-12-30 01:01:07)
+[2026-12-30 03:16:07] [INFO] RTC sync (periodic) OK -> local: 2026-12-30 03:16:07 (raw UTC: 2026-12-30 01:16:07)
+[2026-12-30 03:31:07] [INFO] RTC sync (periodic) OK -> local: 2026-12-30 03:31:07 (raw UTC: 2026-12-30 01:31:07)
+[2026-12-30 03:46:07] [INFO] RTC sync (periodic) OK -> local: 2026-12-30 03:46:07 (raw UTC: 2026-12-30 01:46:07)
+[2026-12-30 04:01:07] [INFO] RTC sync (periodic) OK -> local: 2026-12-30 04:01:07 (raw UTC: 2026-12-30 02:01:07)
+[2026-12-30 04:16:07] [INFO] RTC sync (periodic) OK -> local: 2026-12-30 04:16:07 (raw UTC: 2026-12-30 02:16:07)
+[2026-12-30 04:31:07] [INFO] RTC sync (periodic) OK -> local: 2026-12-30 04:31:07 (raw UTC: 2026-12-30 02:31:07)
+[2026-12-30 04:46:07] [INFO] RTC sync (periodic) OK -> local: 2026-12-30 04:46:07 (raw UTC: 2026-12-30 02:46:07)
+[2026-12-30 05:01:07] [INFO] RTC sync (periodic) OK -> local: 2026-12-30 05:01:07 (raw UTC: 2026-12-30 03:01:07)
+[2026-12-30 05:16:07] [INFO] RTC sync (periodic) OK -> local: 2026-12-30 05:16:07 (raw UTC: 2026-12-30 03:16:07)
+[2026-12-30 05:31:07] [INFO] RTC sync (periodic) OK -> local: 2026-12-30 05:31:07 (raw UTC: 2026-12-30 03:31:07)
+[2026-12-30 05:46:07] [INFO] RTC sync (periodic) OK -> local: 2026-12-30 05:46:07 (raw UTC: 2026-12-30 03:46:07)
+[2026-12-30 06:01:07] [INFO] RTC sync (periodic) OK -> local: 2026-12-30 06:01:07 (raw UTC: 2026-12-30 04:01:07)
+[2026-12-30 06:16:07] [INFO] RTC sync (periodic) OK -> local: 2026-12-30 06:16:07 (raw UTC: 2026-12-30 04:16:07)
+[2026-12-30 06:31:07] [INFO] RTC sync (periodic) OK -> local: 2026-12-30 06:31:07 (raw UTC: 2026-12-30 04:31:07)
+[2026-12-30 06:46:07] [INFO] RTC sync (periodic) OK -> local: 2026-12-30 06:46:07 (raw UTC: 2026-12-30 04:46:07)
+[2026-12-30 07:01:07] [INFO] RTC sync (periodic) OK -> local: 2026-12-30 07:01:07 (raw UTC: 2026-12-30 05:01:07)
+[2026-12-30 07:16:07] [INFO] RTC sync (periodic) OK -> local: 2026-12-30 07:16:07 (raw UTC: 2026-12-30 05:16:07)
+[2026-12-30 07:31:07] [INFO] RTC sync (periodic) OK -> local: 2026-12-30 07:31:07 (raw UTC: 2026-12-30 05:31:07)
+[2026-12-30 07:46:07] [INFO] RTC sync (periodic) OK -> local: 2026-12-30 07:46:07 (raw UTC: 2026-12-30 05:46:07)
+[2026-12-30 08:01:07] [INFO] RTC sync (periodic) OK -> local: 2026-12-30 08:01:07 (raw UTC: 2026-12-30 06:01:07)
+[2026-12-30 08:16:08] [INFO] RTC sync (periodic) OK -> local: 2026-12-30 08:16:08 (raw UTC: 2026-12-30 06:16:08)
+[2026-12-30 08:31:08] [INFO] RTC sync (periodic) OK -> local: 2026-12-30 08:31:08 (raw UTC: 2026-12-30 06:31:08)
+[2026-12-30 08:46:08] [INFO] RTC sync (periodic) OK -> local: 2026-12-30 08:46:08 (raw UTC: 2026-12-30 06:46:08)
+[2026-12-30 09:01:08] [INFO] RTC sync (periodic) OK -> local: 2026-12-30 09:01:08 (raw UTC: 2026-12-30 07:01:08)
+[2026-12-30 09:11:34] [INFO] Deleted CSV file: /data_001.csv
+[2026-12-30 09:11:38] [INFO] Deleted CSV file: /data_002.csv
+[2026-12-30 09:11:48] [INFO] Deleted CSV file: /data_20261229_124949.csv
+[2026-12-30 09:13:03] [INFO] Deleted CSV file: /data_20261229_125557.csv
+[2026-12-30 09:13:06] [INFO] Deleted CSV file: /data_20261229_184346.csv
+[2026-12-30 09:13:08] [INFO] Deleted CSV file: /data_20261229_191456.csv
+[2026-12-30 09:13:11] [INFO] Deleted CSV file: /data_20261229_191845.csv
+[2026-12-30 09:13:17] [INFO] Deleted CSV file: /data_20261229_191910.csv
+[2026-12-30 09:16:08] [INFO] RTC sync (periodic) OK -> local: 2026-12-30 09:16:08 (raw UTC: 2026-12-30 07:16:08)
+[uptime_0s] [INFO] === Booting D1 Mini BME280 Logger v0.17.3 ===
+[uptime_0s] [INFO] --- I2C Bus Scanner Start ---
+[uptime_0s] [INFO] Found I2C device at 0x68 (DS3231 RTC confirmed on bus)
+[uptime_0s] [INFO] Found I2C device at 0x76 -> Chip ID 0x60 (BME280 - has humidity)
+[uptime_1s] [INFO] I2C Check -> RTC (0x68): SEEN | Sensor (0x76/0x77): SEEN
+[uptime_1s] [INFO] --- I2C Bus Scanner End ---
+[uptime_1s] [INFO] RTC confirmed: DS3231 at 0x68 | OSF/lostPower flag=clear | RTC time=valid | coin-cell voltage: not measurable by DS3231 (measure CR2032 directly)
+[2026-12-30 09:17:55] [INFO] RTC sync (boot) OK -> local: 2026-12-30 09:17:55 (raw UTC: 2026-12-30 07:17:55)
+[2026-12-30 09:17:55] [INFO] Startup supply voltage (5V pin / A0 divider): 0.03 V
+[2026-12-30 09:17:55] [INFO] Created CSV (BME280): /data_20261230_091755.csv
+[2026-12-30 09:17:56] [INFO] BME280 initialized OK (detected: BME280 (0x60))
+[2026-12-30 09:17:56] [INFO] Startup altitude (pressure-derived, fixed location): 58.87 m (sea_level_hpa=1013.25 hPa)
+[2026-12-30 09:17:56] [INFO] Connecting STA Wi-Fi: tinman (hostname: d1-bme280-logger)
+[2026-12-30 09:18:01] [INFO] STA Connected. IP: 172.16.20.215
+[2026-12-30 09:33:02] [INFO] RTC sync (periodic) OK -> local: 2026-12-30 09:33:02 (raw UTC: 2026-12-30 07:33:02)
